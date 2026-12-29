@@ -1,12 +1,12 @@
 {
-    "subject": "język angielski",
-    "name": "Olka",
-    "description": "Cześć! Szukam nauczyciela po lingwistyce stosowanej (UAM, WAW) do zajęć. Poziom B1/B2.",
-    "location": "N/A",
-    "price": "",
-    "time_detail": "cena do ustalenia",
+    "subject": "język niemiecki",
+    "name": "Arkadiusz Nowakowski",
+    "description": "Szukam kogoś do nauki niemieckiego w Poznaniu na Jeżycach. Chcę spotykać się na żywo, nie interesują mnie lekcje online. Potrzebuję niemieckiego do pracy....",
+    "location": "Poznań",
+    "price": "50",
+    "time_detail": "/ 60 minut",
     "date_added": [
-        "28",
+        "29",
         "grudnia",
         "2026"
     ]
